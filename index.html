@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="uts.css">
+     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+    <title>Profil formulir</title>
+</head>
+<body>
+
+    <header id="header-profil" title="Bagian header">
+        <div class="profil-pribadi">
+            <p class="section-label">Profil Pribadi</p>
+            <p class="profil-nama">Ahmad Muflih</p>
+            <p class="profil-detail">Nim: 246250064</p>
+            <p class="profil-detail">Hobi: Gaming, Membaca, Belajar</p>
+        </div>
+
+        <div class="image-profil">
+            <img
+                class="foto-profil"
+                src="stars.jpg" 
+                alt="Foto Profil"
+                width="200"
+                >
+        </div>
+    </header>
+
+
+    <!-- Biodata -->
+    <section id="section-biodata" class="section" title="Bagian biodata lengkap">
+        <p class="section-label">Informasi</p>
+        <h3>Biodata lengkap</h3>
+
+        <table id="table-biodata">
+            <thead>
+                <tr>
+                    <th>Keterangan</th>
+                    <th>Detail</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td>Ahmad Muflih</td>
+                </tr>
+                <tr>
+                    <td>NIM</td>
+                    <td>246250064</td>
+                </tr>
+                <tr>
+                    <td>Hobi</td>
+                    <td>Gaming, Membaca, Belajar</td>
+                </tr>
+                <tr>
+                    <td>Program Studi</td>
+                    <td>Teknik Informatika</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="section-aktivitas" class="section" title="Bagian aktivitas">
+        <p class="section-label">Aktivitas</p>
+        <p class="section-description">Hobi dan Keseharian</p>
+
+
+        <div class="activity-card">
+            <h3>Daftar Hobi</h3>
+            <ul>
+                <li>Belajar bahasa pemrograman baru</li>
+                <li>Mengikuti kompetisi coding</li>
+                <li>Bermain game strategi</li>
+                <li>Olahraga futsal akhir pekan</li>
+            </ul>
+        </div>
+
+        <div class="activity-card">
+            <h3>Rutinitas dan Keseharian</h3>
+            <ol>
+                <li>Bangun pagi pukul 07.00</li>
+                <li>Berolahraga pagi</li>
+                <li>Makan sarapan</li>
+                <li>Pergi ke kampus</li>
+                <li>Belajar di kampus</li>
+                <li>Makan siang di kampus</li>
+                <li>Pergi ke rumah</li>
+                <li>Makan malam</li>
+                <li>Bermain game atau membaca</li>
+                <li>Tidur pukul 23.00</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Form -->
+     <section class="section" id="section-form" title="Bagian formulir kontak">
+        <p class="section-label">Kontak</p>
+        <h2>Hubungi Saya</h2>
+
+        <form id="form-kontak" action="#" method="POST" >
+            <div class="form-kontak">
+                <label for="nama">Nama lengkap</label>
+                <input type="text" id="nama" name="nama" required>
+            </div>
+
+            <div class="form-kontak">
+                <label for="email">Alamat email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="">jenis kelamin</label>
+                <div class="option-row">
+                    <div class="radio-option">
+                        <input type="radio" id="laki-laki" name="jenis_kelamin" value="laki-laki" required>
+                        <label for="laki-laki">Laki-laki</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan" required>
+                        <label for="perempuan">Perempuan</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="">Hobi</label>
+                <div class="option-row">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="hobi-gaming" name="hobi" value="gaming">
+                        <label for="hobi-gaming">Gaming</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="hobi-programming" name="hobi" value="programming">
+                        <label for="hobi-programming">Programming</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="hobi-olahraga" name="hobi" value="olahraga">
+                        <label for="hobi-olahraga">Olahraga</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="hobi-baca" name="hobi" value="baca">
+                        <label for="hobi-baca">Membaca</label>
+                    </div>
+                </div>
+            </div>
+            <button type="submit">Kirim</button>
+        </form>
+     </section>
+
+
+     <!-- footer -->
+     <footer>
+         <p>&copy; 2026 Ahmad Muflih</p>
+     </footer>
+ </body>
+</html>
